@@ -1,0 +1,136 @@
+/* Сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Центрирование */
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: rgb(153, 151, 147);
+}
+
+/* Контейнер */
+.slider-container {
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Заголовок */
+.slider-title {
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+/* Блок слайдера */
+.slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.image-wrapper {
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 4px solid #e2e8f0;
+    background: #f1f5f9;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Кнопки */
+.slider-btn {
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 28px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+
+    box-shadow:0 5px 15px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0;
+}
+
+.slider-btn:hover {
+    background: #1d4ed8;
+    transform: scale(1.08);
+}
+
+.slider-btn:active {
+    transform: scale(0.95);
+}
+
+/* Счётчик */
+.slider-counter {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #334155;
+    font-weight: bold;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+
+    .slider {
+        gap: 12px;
+    }
+
+    .slider-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+
+    .slider-container {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .slider {
+        flex-direction: column;
+    }
+
+    .image-wrapper {
+        width: 100%;
+    }
+
+    .slider-btn {
+        width: 100%;
+        border-radius: 12px;
+    }
+}
